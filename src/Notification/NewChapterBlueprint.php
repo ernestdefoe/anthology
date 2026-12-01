@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\Anthology\Notification;
+namespace ErnestDefoe\Anthology\Notification;
 
-use Ernestdefoe\Anthology\Series;
+use ErnestDefoe\Anthology\Series;
 use Flarum\Database\AbstractModel;
 use Flarum\Discussion\Discussion;
 use Flarum\Locale\TranslatorInterface;

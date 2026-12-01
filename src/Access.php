@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Anthology;
+namespace ErnestDefoe\Anthology;
 
 use Flarum\Discussion\Discussion;
 use Flarum\User\User;

@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\Anthology\Search;
+namespace ErnestDefoe\Anthology\Search;
 
-use Ernestdefoe\Anthology\Series;
+use ErnestDefoe\Anthology\Series;
 use Flarum\Search\Database\AbstractSearcher;
 use Flarum\User\User;
 use Illuminate\Database\Eloquent\Builder;

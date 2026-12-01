@@ -1,10 +1,10 @@
 <?php
 
-namespace Ernestdefoe\Anthology\Content;
+namespace ErnestDefoe\Anthology\Content;
 
-use Ernestdefoe\Anthology\Access;
-use Ernestdefoe\Anthology\Covers;
-use Ernestdefoe\Anthology\Series;
+use ErnestDefoe\Anthology\Access;
+use ErnestDefoe\Anthology\Covers;
+use ErnestDefoe\Anthology\Series;
 use Flarum\Frontend\Document;
 use Flarum\Http\RequestUtil;
 use Flarum\Http\UrlGenerator;

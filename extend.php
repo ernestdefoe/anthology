@@ -11,15 +11,15 @@
  * a tag they can't read is never listed, counted or announced to them.
  */
 
-use Ernestdefoe\Anthology\SeriesVisibility;
-use Ernestdefoe\Anthology\Api;
-use Ernestdefoe\Anthology\Chapter;
-use Ernestdefoe\Anthology\Content\SeriesDocument;
-use Ernestdefoe\Anthology\Notification\NewChapterBlueprint;
-use Ernestdefoe\Anthology\Policy;
-use Ernestdefoe\Anthology\Search;
-use Ernestdefoe\Anthology\Series;
-use Ernestdefoe\Anthology\Tags;
+use ErnestDefoe\Anthology\SeriesVisibility;
+use ErnestDefoe\Anthology\Api;
+use ErnestDefoe\Anthology\Chapter;
+use ErnestDefoe\Anthology\Content\SeriesDocument;
+use ErnestDefoe\Anthology\Notification\NewChapterBlueprint;
+use ErnestDefoe\Anthology\Policy;
+use ErnestDefoe\Anthology\Search;
+use ErnestDefoe\Anthology\Series;
+use ErnestDefoe\Anthology\Tags;
 use Flarum\Api\Endpoint;
 use Flarum\Api\Resource\DiscussionResource;
 use Flarum\Api\Resource\ForumResource;

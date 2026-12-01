@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Anthology\Api;
+namespace ErnestDefoe\Anthology\Api;
 
 use Psr\Http\Message\ServerRequestInterface;
 

@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\Anthology\Search\Filter;
+namespace ErnestDefoe\Anthology\Search\Filter;
 
-use Ernestdefoe\Anthology\Tags\SeriesTags;
+use ErnestDefoe\Anthology\Tags\SeriesTags;
 use Flarum\Search\Database\DatabaseSearchState;
 use Flarum\Search\Filter\FilterInterface;
 use Flarum\Search\SearchState;

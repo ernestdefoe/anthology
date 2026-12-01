@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\Anthology\Tests\integration\api;
+namespace ErnestDefoe\Anthology\Tests\integration\api;
 
-use Ernestdefoe\Anthology\Tests\integration\AnthologyTestCase;
+use ErnestDefoe\Anthology\Tests\integration\AnthologyTestCase;
 use PHPUnit\Framework\Attributes\Test;
 
 /** The admin switch "Show series badge in discussion lists", off. */

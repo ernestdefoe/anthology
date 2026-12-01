@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\Anthology\Tests\integration\api;
+namespace ErnestDefoe\Anthology\Tests\integration\api;
 
-use Ernestdefoe\Anthology\Tests\integration\AnthologyTestCase;
+use ErnestDefoe\Anthology\Tests\integration\AnthologyTestCase;
 use PHPUnit\Framework\Attributes\Test;
 
 /** The count beside the profile's Series tab: only series this reader can open. */

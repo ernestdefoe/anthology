@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Anthology\Job;
+namespace ErnestDefoe\Anthology\Job;
 
-use Ernestdefoe\Anthology\Notification\NewChapterBlueprint;
-use Ernestdefoe\Anthology\Series;
+use ErnestDefoe\Anthology\Notification\NewChapterBlueprint;
+use ErnestDefoe\Anthology\Series;
 use Flarum\Discussion\Discussion;
 use Flarum\Group\Group;
 use Flarum\Notification\NotificationSyncer;

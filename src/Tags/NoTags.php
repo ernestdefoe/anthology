@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Anthology\Tags;
+namespace ErnestDefoe\Anthology\Tags;
 
 use Flarum\User\User;
 use Illuminate\Database\Eloquent\Builder;

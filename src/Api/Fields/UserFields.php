@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Anthology\Api\Fields;
+namespace ErnestDefoe\Anthology\Api\Fields;
 
-use Ernestdefoe\Anthology\Access;
-use Ernestdefoe\Anthology\Series;
+use ErnestDefoe\Anthology\Access;
+use ErnestDefoe\Anthology\Series;
 use Flarum\Api\Context;
 use Flarum\Api\Resource\UserResource;
 use Flarum\Api\Schema;

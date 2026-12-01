@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Anthology;
+namespace ErnestDefoe\Anthology;
 
 use Flarum\Foundation\ValidationException;
 use Flarum\Locale\TranslatorInterface;

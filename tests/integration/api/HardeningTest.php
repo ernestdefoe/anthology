@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\Anthology\Tests\integration\api;
+namespace ErnestDefoe\Anthology\Tests\integration\api;
 
-use Ernestdefoe\Anthology\Tests\integration\AnthologyTestCase;
+use ErnestDefoe\Anthology\Tests\integration\AnthologyTestCase;
 use Carbon\Carbon;
 use Flarum\Group\Group;
 use Laminas\Diactoros\UploadedFile;

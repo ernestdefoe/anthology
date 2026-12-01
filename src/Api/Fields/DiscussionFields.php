@@ -1,11 +1,11 @@
 <?php
 
-namespace Ernestdefoe\Anthology\Api\Fields;
+namespace ErnestDefoe\Anthology\Api\Fields;
 
-use Ernestdefoe\Anthology\Access;
-use Ernestdefoe\Anthology\Api\ListSeriesBadge;
-use Ernestdefoe\Anthology\Chapters;
-use Ernestdefoe\Anthology\DiscussionSeries;
+use ErnestDefoe\Anthology\Access;
+use ErnestDefoe\Anthology\Api\ListSeriesBadge;
+use ErnestDefoe\Anthology\Chapters;
+use ErnestDefoe\Anthology\DiscussionSeries;
 use Flarum\Api\Context;
 use Flarum\Api\Resource\DiscussionResource;
 use Flarum\Api\Schema;

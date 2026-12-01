@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Anthology\Tests\integration;
+namespace ErnestDefoe\Anthology\Tests\integration;
 
 use Carbon\Carbon;
 use Flarum\Discussion\Discussion;

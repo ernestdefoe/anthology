@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Anthology\Tags;
+namespace ErnestDefoe\Anthology\Tags;
 
 use Flarum\Foundation\AbstractServiceProvider;
 

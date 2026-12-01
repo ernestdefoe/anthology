@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Anthology;
+namespace ErnestDefoe\Anthology;
 
 use Illuminate\Database\Eloquent\Builder;
 

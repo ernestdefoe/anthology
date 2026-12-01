@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Anthology\Policy;
+namespace ErnestDefoe\Anthology\Policy;
 
-use Ernestdefoe\Anthology\Access;
-use Ernestdefoe\Anthology\Series;
+use ErnestDefoe\Anthology\Access;
+use ErnestDefoe\Anthology\Series;
 use Flarum\User\Access\AbstractPolicy;
 use Flarum\User\User;
 

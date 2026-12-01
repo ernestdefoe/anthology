@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\Anthology\Api;
+namespace ErnestDefoe\Anthology\Api;
 
-use Ernestdefoe\Anthology\Access;
+use ErnestDefoe\Anthology\Access;
 use Flarum\Api\Context;
 use Flarum\Api\Endpoint\Index;
 use Flarum\Settings\SettingsRepositoryInterface;

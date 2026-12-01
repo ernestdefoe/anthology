@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Anthology;
+namespace ErnestDefoe\Anthology;
 
 use Carbon\Carbon;
-use Ernestdefoe\Anthology\Job\NotifyFollowers;
+use ErnestDefoe\Anthology\Job\NotifyFollowers;
 use Flarum\Discussion\Discussion;
 use Flarum\User\Exception\PermissionDeniedException;
 use Flarum\User\User;

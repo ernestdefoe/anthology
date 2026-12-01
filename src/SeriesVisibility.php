@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Anthology;
+namespace ErnestDefoe\Anthology;
 
 use Flarum\User\User;
 use Illuminate\Database\Eloquent\Builder;

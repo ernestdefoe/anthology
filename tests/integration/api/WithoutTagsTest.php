@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Anthology\Tests\integration\api;
+namespace ErnestDefoe\Anthology\Tests\integration\api;
 
 use Flarum\Testing\integration\RetrievesAuthorizedUsers;
 use Flarum\Testing\integration\TestCase;

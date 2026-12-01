@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Anthology\Tests\integration\api;
+namespace ErnestDefoe\Anthology\Tests\integration\api;
 
-use Ernestdefoe\Anthology\Series;
-use Ernestdefoe\Anthology\Tests\integration\AnthologyTestCase;
+use ErnestDefoe\Anthology\Series;
+use ErnestDefoe\Anthology\Tests\integration\AnthologyTestCase;
 use Flarum\User\User;
 use PHPUnit\Framework\Attributes\Test;
 

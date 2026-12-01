@@ -1,17 +1,17 @@
 <?php
 
-namespace Ernestdefoe\Anthology\Api;
+namespace ErnestDefoe\Anthology\Api;
 
 use Carbon\Carbon;
-use Ernestdefoe\Anthology\Access;
-use Ernestdefoe\Anthology\Chapter;
-use Ernestdefoe\Anthology\Covers;
-use Ernestdefoe\Anthology\Follow;
-use Ernestdefoe\Anthology\Reading;
-use Ernestdefoe\Anthology\Series;
-use Ernestdefoe\Anthology\SeriesWord;
-use Ernestdefoe\Anthology\SeriesWords;
-use Ernestdefoe\Anthology\Tags\SeriesTags;
+use ErnestDefoe\Anthology\Access;
+use ErnestDefoe\Anthology\Chapter;
+use ErnestDefoe\Anthology\Covers;
+use ErnestDefoe\Anthology\Follow;
+use ErnestDefoe\Anthology\Reading;
+use ErnestDefoe\Anthology\Series;
+use ErnestDefoe\Anthology\SeriesWord;
+use ErnestDefoe\Anthology\SeriesWords;
+use ErnestDefoe\Anthology\Tags\SeriesTags;
 use Flarum\Api\Context;
 use Flarum\Api\Endpoint;
 use Flarum\Api\Resource\AbstractDatabaseResource;

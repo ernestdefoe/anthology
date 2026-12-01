@@ -1,10 +1,10 @@
 <?php
 
-namespace Ernestdefoe\Anthology\Api;
+namespace ErnestDefoe\Anthology\Api;
 
-use Ernestdefoe\Anthology\Access;
-use Ernestdefoe\Anthology\Covers;
-use Ernestdefoe\Anthology\Series;
+use ErnestDefoe\Anthology\Access;
+use ErnestDefoe\Anthology\Covers;
+use ErnestDefoe\Anthology\Series;
 use Flarum\Http\RequestUtil;
 use Flarum\User\Exception\PermissionDeniedException;
 use Illuminate\Support\Arr;

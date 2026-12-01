@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\Anthology\Api\Fields;
+namespace ErnestDefoe\Anthology\Api\Fields;
 
-use Ernestdefoe\Anthology\Access;
+use ErnestDefoe\Anthology\Access;
 use Flarum\Api\Context;
 use Flarum\Api\Schema;
 
