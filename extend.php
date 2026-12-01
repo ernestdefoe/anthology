@@ -11,7 +11,6 @@
  * a tag they can't read is never listed, counted or announced to them.
  */
 
-use ErnestDefoe\Anthology\SeriesVisibility;
 use ErnestDefoe\Anthology\Api;
 use ErnestDefoe\Anthology\Chapter;
 use ErnestDefoe\Anthology\Content\SeriesDocument;
@@ -19,6 +18,7 @@ use ErnestDefoe\Anthology\Notification\NewChapterBlueprint;
 use ErnestDefoe\Anthology\Policy;
 use ErnestDefoe\Anthology\Search;
 use ErnestDefoe\Anthology\Series;
+use ErnestDefoe\Anthology\SeriesVisibility;
 use ErnestDefoe\Anthology\Tags;
 use Flarum\Api\Endpoint;
 use Flarum\Api\Resource\DiscussionResource;

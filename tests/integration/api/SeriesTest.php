@@ -412,6 +412,7 @@ class SeriesTest extends AnthologyTestCase
         $processors = new \ReflectionProperty(User::class, 'groupProcessors');
         $before = $processors->getValue();
         User::addGroupProcessor(fn (User $user, array $ids) => $user->id === 3 ? [\Flarum\Group\Group::GUEST_ID] : $ids);
+
         try {
             $this->add(6, $series['id']);
         } finally {

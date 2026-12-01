@@ -2,8 +2,8 @@
 
 namespace ErnestDefoe\Anthology\Tests\integration\api;
 
-use ErnestDefoe\Anthology\Tests\integration\AnthologyTestCase;
 use Carbon\Carbon;
+use ErnestDefoe\Anthology\Tests\integration\AnthologyTestCase;
 use Flarum\Group\Group;
 use Laminas\Diactoros\UploadedFile;
 use PHPUnit\Framework\Attributes\Test;
