@@ -45,9 +45,11 @@ Members can only add discussions they started, and only to their own series.
 
 ```sh
 composer require ernestdefoe/anthology
-php flarum migrate
+php flarum extension:enable ernestdefoe-anthology
 php flarum cache:clear
 ```
+
+Enabling runs Anthology's migrations; you can enable it in the admin panel instead of with the command.
 
 ## Updating
 
