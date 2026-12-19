@@ -26,7 +26,7 @@
     .icon {
       position: absolute;
       top: 10px;
-      left: 10px;
+      inset-inline-start: 10px;
       opacity: 0.5;
     }
   }
@@ -139,7 +139,7 @@
     }
     .AnthologyStatus {
       position: absolute;
-      left: 8px;
+      inset-inline-start: 8px;
       bottom: 8px;
     }
   }
@@ -186,7 +186,7 @@
 .AnthologyHero {
   position: relative;
   overflow: hidden;
-  text-align: left;
+  text-align: start;
   padding: 30px 0;
 
   &-backdrop {
@@ -421,7 +421,7 @@
   padding: 4px;
   border-radius: var(--border-radius);
   background: color-mix(in srgb, currentColor 10%, transparent);
-  text-align: left;
+  text-align: start;
 
   a,
   a:hover,
@@ -435,7 +435,8 @@
     gap: 8px;
     align-items: center;
     min-width: 0;
-    padding: 2px 8px 2px 2px;
+    padding-block: 2px;
+    padding-inline: 2px 8px;
   }
   .AnthologyBar-cover {
     flex: 0 0 auto;
@@ -512,7 +513,7 @@
     align-items: center;
     max-width: 100%;
     min-width: 0;
-    margin-left: auto;
+    margin-inline-start: auto;
   }
   &-nextTitle {
     overflow: hidden;
@@ -673,7 +674,7 @@
   }
   .AnthologyNext .AnthologyNext-next {
     width: 100%;
-    margin-left: 0;
+    margin-inline-start: 0;
     justify-content: center;
   }
   .AnthologyChapter-tools .Button {
@@ -684,7 +685,7 @@
 
 // The series badge beside a chapter's tags in the discussion list: a quiet book, the series name in its tooltip.
 .DiscussionListItem-info .item-anthology {
-  margin-right: 4px;
+  margin-inline-end: 4px;
 }
 .AnthologyBadge {
   display: inline-flex;
@@ -705,4 +706,9 @@
   &:focus-visible {
     color: var(--text-color);
   }
+}
+
+// Back and next arrows follow the reading direction on right-to-left forums.
+:dir(rtl) .AnthologyBar-step :is(.fa-chevron-left, .fa-chevron-right) {
+  transform: scaleX(-1);
 }
